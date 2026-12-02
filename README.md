@@ -22,7 +22,7 @@ Local selftest on the kit's practice set: **10 / 10 solved**, **0 bad**, verifyi
 | metric | value |
 | --- | --- |
 | instances solved | 10 / 10 |
-| total moves (all 10) | 214 |
+| total moves (all 10) | 216 |
 | solution length range | 20–22 moves |
 | full-set wall clock | 55 439 ms |
 | first call incl. table build | 4 657 ms |
